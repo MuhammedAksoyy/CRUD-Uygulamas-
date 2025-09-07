@@ -1,2 +1,2 @@
-# CRUD-Uygulamas-
+# CRUD-Uygulamasi-
 Basarsoft CRUD Uygulaması
